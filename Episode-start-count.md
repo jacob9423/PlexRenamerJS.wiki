@@ -1,10 +1,10 @@
 
 
-Episode Start Count
+**Episode Start Count**
 
 This feature allows you to choose what episode to start at. This is useful when ripping Blu-ray's as they tend to have multiple episodes on them.
 
-Example
+**Example**
 
 The first Blu-ray has episode 1-7 then the second Blu-ray has episode 8-12.
 
